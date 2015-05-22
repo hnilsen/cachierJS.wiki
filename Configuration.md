@@ -1,6 +1,7 @@
 # Configuration parameters
 
-`   var config = {
+```javascript
+   var config = {
         prefix: "__ls__",
         debug: false,
         hashLength: 32,
@@ -16,5 +17,6 @@
             return window.YaMD5.hashStr(file);
         },
         resourceTimeout: 30000
-    };`
+    };
+```
 
